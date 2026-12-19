@@ -1,5 +1,5 @@
 # BUG-FINDER
-This script, created by @Amirprx3, is designed to scan web pages for potential security vulnerabilities, specifically focusing on JavaScript files and links that may pose security risks.
+This script, created by @S1L3NT3XPL01T, is designed to scan web pages for potential security vulnerabilities, specifically focusing on JavaScript files and links that may pose security risks.
 
 ## Features
 + Banner Display: Shows an animated ASCII art banner with system information.
